@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>MEMBER DIRECTORY</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>MEMBER DIRECTORY</h1>
+    <p class="intro">Explore companies based at Scale Space and I-HUB. Search, sort, and filter.</p>
+    <div class="controls">
+      <input id="searchInput" type="search" placeholder="Search company, sector, or keywords…" />
+      <select id="buildingFilter">
+        <option value="">All buildings</option>
+        <option value="Scale Space">Scale Space</option>
+        <option value="I-HUB">I-HUB</option>
+      </select>
+      <select id="sectorFilter">
+        <option value="">All sectors</option>
+        <option>Health and Life Sciences</option>
+        <option>Digital and AI</option>
+        <option>Sustainability</option>
+        <option>Security</option>
+        <option>Other</option>
+      </select>
+      <select id="sortBy">
+        <option value="asc">Name (A–Z)</option>
+        <option value="desc">Name (Z–A)</option>
+      </select>
+      <button id="clearFilters" type="button">Clear filters</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <ul id="results" class="cards"></ul>
+    <p id="emptyState" class="empty" hidden>No matching companies.</p>
+  </main>
+
+  <footer class="container footer">
+    <p>Data © Scale Space & I-HUB • Logos belong to their respective owners.</p>
+  </footer>
+
+  <template id="cardTemplate">
+    <li class="card">
+      <div class="logoWrap">
+        <img class="logo" alt="" />
+      </div>
+      <div class="meta">
+        <h2 class="name"></h2>
+        <p class="desc"></p>
+        <p class="tags"></p>
+        <p class="links"><a class="website" target="_blank" rel="noopener">Website</a></p>
+      </div>
+    </li>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
